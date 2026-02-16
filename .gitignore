@@ -1,0 +1,17 @@
+# System & Docker artifacts
+__pycache__/
+*.pyc
+.DS_Store
+.venv
+.env
+
+# Runtime Logs & Temp Files
+*.log
+flood.log
+flood_test.py
+measure.py
+memfd_attack.py
+
+# Binaries (if compiled locally)
+ot_service
+*.sha256
